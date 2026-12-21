@@ -1,6 +1,11 @@
 # Keep SHA-bound protocol vectors byte-identical on every checkout.
 test-vectors/v0.2/*.json text eol=lf
 
+# Keep root license files LF-stable across platforms.
+LICENSE text eol=lf
+LICENSE-DOCS text eol=lf
+LICENSING.md text eol=lf
+
 # Content-addressed kit and clean-room packets must retain exact committed bytes.
 conformance/** -text
 implementations/python/** -text
